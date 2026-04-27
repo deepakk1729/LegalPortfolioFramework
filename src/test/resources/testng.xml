@@ -1,0 +1,27 @@
+<!DOCTYPE suite SYSTEM "https://testng.org/testng-1.0.dtd">
+
+<suite name="Automation Suite" preserve-order="true">
+
+    <!-- Extent Report Listener -->
+    <listeners>
+        <listener class-name="listeners.ExtentTestListener"/>
+    </listeners>
+
+    <test name="Regression Tests">
+        <classes>
+            <class name="tests.VerifyAllocatorAssignReqToAttorneyFromUnassignBucketTest"/>
+            <class name="tests.VerifyAllocatorEditReqFromUnassignBucketTest"/>
+            <class name="tests.VerifyAllocatorCloseReqFromUnassignBucketTest"/>
+            <class name="tests.VerifyAllocatorReassignReqFromAllocatedBucketTest"/>
+            <class name="tests.VerifyAllocatorEditReqFromAllocatedBucketTest"/>
+            <class name="tests.VerifyAllocatorCloseReqFromAllocatedBucketTest"/>
+            <class name="tests.VerifyAllocatorReassignReqFromAcceptedBucketTest"/>
+            <class name="tests.VerifyAllocatorEditReqFromAcceptedBucketTest"/>
+            <class name="tests.VerifyAllocatorReassignReqFromClosedBucketTest"/>
+            <class name="tests.VerifyAllocatorEditReqFromClosedBucketTest"/>
+            <class name="tests.VerifyNewNRLRequestCreatedFromEmailTest"/>
+            <class name="tests.VerifyNewNDARequestCreatedFromEmailTest"/>
+        </classes>
+    </test>
+
+</suite>
